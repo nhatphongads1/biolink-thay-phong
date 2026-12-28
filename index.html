@@ -1,55 +1,63 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nhật Phong AI Global – BioLink</title>
 <meta name="description" content="Nhật Phong AI Global – Xây KOL AI & kiếm tiền affiliate với công cụ AI.">
 <style>
-:root{--bg:#f3f7fc;--card:#ffffff;--line:#1F5FBF;--navy:#0B1F44;--blue:#1F5FBF;--text:#0B1F44;--mut:#4a5a78}
-*{box-sizing:border-box;margin:0}
-body{min-height:100vh;background:linear-gradient(180deg,#e9f1fc 0,var(--bg) 420px);color:var(--text);font:16px/1.55 system-ui,"Segoe UI",sans-serif;display:flex;justify-content:center;padding:32px 16px 48px}
-main{width:100%;max-width:480px;text-align:center}
-.avatar{width:104px;height:104px;border-radius:50%;border:4px solid var(--blue);background:var(--navy);color:#fff;display:grid;place-items:center;margin:0 auto 14px;font:700 40px Georgia,serif;overflow:hidden}
+:root{--bg:#f5f7fb;--card:#ffffff;--border:#dfe6f2;--text:#0b1f44;--mut:#5a6b8a;--blue:#1f5fbf;--navy:#0b1f44;--tag:#e6eefc}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,"Segoe UI",sans-serif;display:flex;justify-content:center;padding:40px 16px 56px}
+main{width:100%;max-width:460px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.avatar{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid var(--blue);background:var(--navy);color:#fff;display:grid;place-items:center;font:700 36px Georgia,serif;overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover}
-h1{font:800 26px Georgia,"Times New Roman",serif;color:var(--navy)}
-.bio{color:var(--mut);margin:6px auto 16px;max-width:38ch;font-weight:500}
-.social{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
-.social a{padding:7px 14px;border:2px solid var(--blue);border-radius:999px;color:var(--blue);text-decoration:none;font-size:14px;font-weight:700;background:#fff}
-.social a:hover,.social a:focus-visible{background:var(--blue);color:#fff}
-.section-title{font-size:13px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.6px;margin:6px 0 10px}
-.links{display:grid;gap:12px}
-.link{display:block;text-align:left;padding:14px 16px;border:2px solid var(--blue);border-radius:14px;background:var(--card);color:var(--navy);text-decoration:none;position:relative;transition:transform .15s,box-shadow .15s}
-.link:hover,.link:focus-visible{transform:translateY(-2px);box-shadow:0 6px 16px rgba(31,95,191,.18)}
-.link b{display:block;font-size:16.5px;font-weight:800}
-.link span{display:block;color:var(--mut);font-size:13.5px;margin-top:2px;font-weight:500}
-.link.hot{background:linear-gradient(135deg,#1F5FBF,#0B1F44);color:#fff}
-.link.hot span{color:#dbe7ff}
-.tag{position:absolute;top:-10px;right:12px;background:#fff;color:var(--blue);font-size:11px;font-weight:800;padding:2px 9px;border-radius:999px;border:2px solid var(--blue);font-style:normal}
-.todo{border-style:dashed;background:#fff7e6;border-color:#c77700;color:#7a4a00}
-.todo b{color:#7a4a00}
-footer{margin-top:26px;font-size:12.5px;color:var(--mut);font-weight:500;line-height:1.5}
+h1{margin-top:20px;font:700 24px Georgia,"Times New Roman",serif;color:var(--navy)}
+.tag{margin-top:12px;display:inline-flex;align-items:center;gap:6px;background:var(--tag);color:var(--blue);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;padding:5px 12px;border-radius:999px}
+.tag i{width:6px;height:6px;border-radius:50%;background:var(--blue);display:inline-block}
+.bio{margin-top:16px;max-width:320px;color:var(--mut);font-size:14px;line-height:1.6}
+.social{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.social a{padding:6px 13px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text);text-decoration:none;font-size:13px;font-weight:600}
+.social a:hover{border-color:var(--blue);color:var(--blue)}
+.section{margin-top:30px;width:100%;font-size:12px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.6px;text-align:left}
+.links{margin-top:12px;width:100%;display:flex;flex-direction:column;gap:12px}
+.link{display:flex;align-items:center;gap:14px;padding:12px 14px;text-align:left;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:14px;position:relative;transition:transform .15s,border-color .15s}
+.link:hover{transform:translateY(-2px);border-color:var(--blue)}
+.icon{flex:0 0 42px;height:42px;border-radius:10px;background:var(--tag);color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:15px}
+.body{flex:1;min-width:0}
+.body b{display:block;font-size:15px;font-weight:700;color:var(--navy)}
+.body span{display:block;font-size:12.5px;color:var(--mut);margin-top:2px;line-height:1.4}
+.arrow{color:var(--mut);font-size:18px}
+.link.hot{background:var(--navy);border-color:var(--navy)}
+.link.hot .icon{background:#fff;color:var(--navy)}
+.link.hot b{color:#fff}
+.link.hot span{color:#c9d8f5}
+.link.hot .arrow{color:#fff}
+.badge{position:absolute;top:-9px;right:12px;background:var(--blue);color:#fff;font-size:10.5px;font-weight:700;padding:2px 9px;border-radius:999px}
+footer{margin-top:28px;font-size:12px;color:var(--mut);line-height:1.5;max-width:360px}
 </style>
 </head>
 <body>
 <main>
   <div class="avatar" id="avatar"></div>
   <h1 id="name"></h1>
+  <span class="tag"><i></i><span id="tag"></span></span>
   <p class="bio" id="bio"></p>
   <nav class="social" id="social" aria-label="Mạng xã hội"></nav>
-  <div class="section-title">Sản phẩm và công cụ mình dùng</div>
+  <div class="section">Sản phẩm và công cụ mình dùng</div>
   <section class="links" id="links" aria-label="Liên kết"></section>
   <footer id="foot"></footer>
 </main>
 
 <script>
-/* ===== SỬA Ở ĐÂY: toàn bộ nội dung trang nằm trong CONFIG =====
-   - Mục có todo:true là chỗ anh cần điền link affiliate của mình. Điền xong thì xoá todo:true.
-   - Chỉ dùng link giới thiệu (affiliate) của chính anh, không dùng link của người khác. */
+/* ===== SỬA Ở ĐÂY =====
+   - Link affiliate: chỉ dùng link giới thiệu của chính anh.
+   - Mục có hot:true sẽ nổi bật. Mục badge là nhãn nhỏ góc trên. */
 const CONFIG = {
   name: "Nhật Phong AI Global",
+  tag: "AI Global · KOL AI System",
   bio: "Xây KOL AI & kiếm tiền affiliate với công cụ AI. Mình chia sẻ đúng những gì mình đã làm thật.",
-  avatar: "avatar.jpg",                            // đường dẫn ảnh, vd "avatar.jpg" (để trống = chữ cái đầu)
+  avatar: "avatar.jpg",
   social: [
     { label: "Website", url: "https://cong-ai-thay-phong.vercel.app/" },
     { label: "Facebook cá nhân", url: "https://www.facebook.com/truongng.nhatphong" },
@@ -57,29 +65,40 @@ const CONFIG = {
     { label: "TikTok", url: "https://www.tiktok.com/@nhatphong.lifeflow" },
     { label: "YouTube", url: "https://www.youtube.com/channel/UClFNpnhKqdDVaJ-xwKxAbTA" }
   ],
-  // Sản phẩm kiếm tiền (affiliate): sản phẩm chính đặt trên cùng, hot: true để nổi bật.
   links: [
-    { title: "Eziclip – trình chỉnh video AI, chạy trên trình duyệt", note: "Công cụ dựng video miễn phí, xuất không giới hạn và không logo. Dùng để chỉnh một video thành nhiều bản cho TikTok, Reels, YouTube. Chạy trên trình duyệt, Mac và Windows, không cần cài đặt.", url: "https://www.eziclip.com/?via=pabDtqL", hot: true, tag: "Mới nhất" },
-    { title: "Makebook – viết và thiết kế sách bằng AI", note: "Giúp biến một ý tưởng thành sách hoàn chỉnh (ebook, truyện, sách tô màu) để bán trên Amazon KDP. Xuất file sẵn sàng in.", url: "https://www.makebook.fr/?via=RKoOv6F" },
-    { title: "ReelForge AI – tạo video ngắn từ kịch bản", note: "Nhập chủ đề hoặc kịch bản, công cụ viết lời, đọc giọng, minh hoạ, thêm phụ đề và nhạc thành video dọc. Gói trả phí có thể lên lịch đăng nhiều nền tảng.", url: "https://reelforgeai.io/?aff=vwpoSwA" },
-    { title: "Vidseries – tự tạo và đăng video không lộ mặt", note: "Nhập chủ đề và phong cách video, kết nối tài khoản mạng xã hội. Công cụ tự tạo và đăng video theo lịch bạn chọn.", url: "https://vidseries.com/?aff=wpNZwyx" }
+    { icon: "EZ", title: "Eziclip", note: "Trình dựng video chạy trên trình duyệt, xuất không giới hạn và không logo. Chỉnh một video thành nhiều bản cho TikTok, Reels, YouTube.", url: "https://www.eziclip.com/?via=pabDtqL", hot: true, badge: "Mới nhất" },
+    { icon: "MB", title: "Makebook", note: "Viết và thiết kế sách bằng AI: ebook, truyện, sách tô màu. Xuất file sẵn sàng in để bán trên Amazon KDP.", url: "https://www.makebook.fr/?via=RKoOv6F" },
+    { icon: "RF", title: "ReelForge AI", note: "Biến chủ đề hoặc kịch bản thành video dọc: lời viết, giọng đọc, minh hoạ, phụ đề, nhạc. Gói trả phí lên lịch đăng nhiều nền tảng.", url: "https://reelforgeai.io/?aff=vwpoSwA" },
+    { icon: "VS", title: "Vidseries", note: "Tự tạo và đăng video không lộ mặt lên mạng xã hội theo lịch anh chọn. Nhập chủ đề, chọn phong cách, kết nối tài khoản.", url: "https://vidseries.com/?aff=wpNZwyx" }
   ],
   disclosure: "Một số link là link giới thiệu (affiliate): mình có thể nhận hoa hồng, giá bạn trả không đổi. Mình chỉ giới thiệu công cụ đã dùng thật."
 };
-/* ================================================================ */
+/* ===================== */
 const $ = id => document.getElementById(id);
 const safe = u => /^https?:\/\//i.test(u) ? u : "#";
-function a(url, cls, html){ const e=document.createElement("a"); e.href=safe(url); e.target="_blank"; e.rel="noopener noreferrer sponsored"; if(cls)e.className=cls; if(html)html(e); return e; }
 document.title = CONFIG.name + " – BioLink";
 $("name").textContent = CONFIG.name;
+$("tag").textContent = CONFIG.tag;
 $("bio").textContent = CONFIG.bio;
-if (CONFIG.avatar) { const i=new Image(); i.src=CONFIG.avatar; i.alt=CONFIG.name; $("avatar").append(i); } else $("avatar").textContent = (CONFIG.name||"?").trim()[0].toUpperCase();
-CONFIG.social.forEach(s => $("social").append(a(s.url, "", e => e.textContent = s.label)));
-CONFIG.links.forEach(l => $("links").append(a(l.url, "link" + (l.hot ? " hot" : "") + (l.todo ? " todo" : ""), e => {
-  if (l.tag) { const t=document.createElement("em"); t.className="tag"; t.textContent=l.tag; e.append(t); }
-  const b=document.createElement("b"); b.textContent=l.title; e.append(b);
-  if (l.note) { const s=document.createElement("span"); s.textContent=l.note; e.append(s); }
-})));
+if (CONFIG.avatar) { const i = new Image(); i.src = CONFIG.avatar; i.alt = CONFIG.name; $("avatar").append(i); }
+else $("avatar").textContent = CONFIG.name.trim()[0].toUpperCase();
+CONFIG.social.forEach(s => {
+  const a = document.createElement("a"); a.href = safe(s.url); a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = s.label; $("social").append(a);
+});
+CONFIG.links.forEach(l => {
+  const a = document.createElement("a");
+  a.href = safe(l.url); a.target = "_blank"; a.rel = "noopener noreferrer sponsored";
+  a.className = "link" + (l.hot ? " hot" : "");
+  if (l.badge) { const b = document.createElement("em"); b.className = "badge"; b.style.fontStyle = "normal"; b.textContent = l.badge; a.append(b); }
+  const ic = document.createElement("span"); ic.className = "icon"; ic.textContent = l.icon || l.title[0];
+  const body = document.createElement("span"); body.className = "body";
+  const t = document.createElement("b"); t.textContent = l.title;
+  const n = document.createElement("span"); n.textContent = l.note;
+  body.append(t, n);
+  const ar = document.createElement("span"); ar.className = "arrow"; ar.textContent = "→";
+  a.append(ic, body, ar);
+  $("links").append(a);
+});
 $("foot").textContent = CONFIG.disclosure;
 </script>
 </body>
